@@ -2,6 +2,7 @@ name: docs-steam-electron
 title: docs-steam-electron
 version: '0.0.1'
 start_page: ROOT:index.adoc
+  - modules/ROOT/nav.adoc
 asciidoc:
   attributes:
     page-toclevels: 3
