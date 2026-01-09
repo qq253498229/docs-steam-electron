@@ -1,0 +1,11 @@
+name: docs-steam-electron
+title: docs-steam-electron
+version: '0.0.1'
+start_page: ROOT:index.adoc
+asciidoc:
+  attributes:
+    page-toclevels: 3
+    page-toctitle: 目录
+    sectnums: 6
+    toc-title: 目录
+    toclevels: 6
